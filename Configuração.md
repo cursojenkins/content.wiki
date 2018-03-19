@@ -2,6 +2,8 @@ Algumas edições da VM necessitam de algumas correções para o funcionamento p
 
 ```wget -O - https://gist.githubusercontent.com/jeffersonsouza/14e1ac073673f7c643df0355672d8d0a/raw/47ea3f7d23248db0852bc9ef391b4bc58898d22a/fix-vm.sh | bash```
 
+```docker pull jeffersonsouza/jenkins:alpine```
+```docker pull jeffersonsouza/jenkins:slave-php5```
 
 Para efetuar o login no Docker Hub, basta executar o seguinte comando no terminal:
 
